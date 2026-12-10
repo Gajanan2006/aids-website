@@ -1,0 +1,11 @@
+{
+  "name": "vpkbiet-aids-website",
+  "version": "1.0.0",
+  "description": "Department of Artificial Intelligence and Data Science, VPKBIET Baramati - static website",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "license": "UNLICENSED"
+}
